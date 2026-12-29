@@ -1,0 +1,12 @@
+.gradle/
+.idea/
+build/
+app/build/
+app/src/main/libs
+app/src/main/obj
+*.iml
+local.properties
+signing/
+app/.cxx/
+app/src/main/jni/openssl/include/
+app/src/main/jni/openssl/*/libcrypto.a

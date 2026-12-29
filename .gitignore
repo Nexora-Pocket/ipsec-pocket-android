@@ -1,0 +1,13 @@
+# Signing keys and passwords: never commit these
+/**/*.jks
+/**/*.keystore
+signing.properties
+local.properties
+*.apk
+*.aab
+openssl.tar.gz
+openssl-3.5.10/
+signing/
+*.p12
+*.pfx
+*.pem.key
